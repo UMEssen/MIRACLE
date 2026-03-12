@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Supported Python version](https://img.shields.io/badge/python-3.13+-blue.svg)](https://www.python.org/downloads/release/python-3131/)
 
-![alt text](images/miracle-banner.png "MIRACLE Banner")
+![alt text](images/MIRACLE.png "MIRACLE Banner")
 
 This project is a documentation of the source code developed for the training and evaluation of 
 **MIRACLE**, the first German embedding model specifically trained on millions of Q&A pairs and 400,000 real-world German medical documents. This model is
