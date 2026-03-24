@@ -9,7 +9,7 @@
 This project is a documentation of the source code developed for the training and evaluation of 
 **MIRACLE**, the first German embedding model specifically trained on millions of Q&A pairs and 400,000 real-world German medical documents. This model is
 designed to understand and generate high-quality embeddings tailored to the complexities of medical language, supporting a variety of use cases such as clinical
-data analysis, medical information retrieval, and healthcare research. If you are interested in using the model, you can try it out on HuggingFace: LINK 🚀
+data analysis, medical information retrieval, and healthcare research. If you are interested in using the model, you can try it out on HuggingFace: https://huggingface.co/SHIPAI-IKIM/miracle-german 🚀
 
 ## Why MIRACLE? 🤔
 
@@ -255,7 +255,8 @@ similarities = cos_sim(query_embeddings, passage_embeddings)
 
 ## Paper 📄
 
-_A comprehensive research paper will be added here, detailing the training process, data sources, and performance benchmarks..._
+Arzideh K., Schäfer H., Idrissi-Yaghir A. et al. "Improving Retrieval Augmented Generation for Health Care by Fine-Tuning Clinical Embedding Models:
+Development and Evaluation Study". Journal of Medical Internet Research, 28, e82997, doi: https://doi.org/10.2196/82997
 
 ---
 
